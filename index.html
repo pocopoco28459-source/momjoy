@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>บอกรักแม่</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Prompt', sans-serif;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background: linear-gradient(to bottom, #ffdee9, #b5fffc);
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 3rem;
+        color: #ff4d6d;
+        margin-bottom: 1rem;
+    }
+
+    img {
+        width: 300px;
+        max-width: 90%;
+        border-radius: 20px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        margin-bottom: 1rem;
+    }
+
+    .heart {
+        font-size: 4rem;
+        animation: heartbeat 1s infinite;
+        margin-bottom: 1rem;
+    }
+
+    @keyframes heartbeat {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.3); }
+    }
+
+    p {
+        font-size: 1.3rem;
+        color: #333;
+        margin-bottom: 1.5rem;
+    }
+
+    button {
+        background-color: #ff4d6d;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        font-size: 1rem;
+        border-radius: 25px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background-color: #ff1f4d;
+    }
+</style>
+</head>
+<body>
+    <h1>รักแม่ที่สุดในโลก</h1>
+    <img src="lovemomjoy.jpg" alt="แม่กับลูก">
+    <div class="heart">❤️</div>
+    <p>ขอบคุณที่เลี้ยงดูและดูแลผมมาตลอดนะครับ วันแม่ปีนี้ไม่มีอะไรให้ มีแค่นี้แหละจุ๊บๆ</p>
+
+    <button onclick="playMusic()">🎵 เล่นเพลงเพราะ ๆ</button>
+    <audio id="bg-music" src="LOSO_Lovemom.mp3"></audio>
+
+    <script>
+        function playMusic() {
+            document.getElementById('bg-music').play();
+        }
+    </script>
+</body>
+</html>
+
+
+
